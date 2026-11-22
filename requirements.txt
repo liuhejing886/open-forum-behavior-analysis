@@ -1,0 +1,16 @@
+# Python 3.10
+pandas==2.3.3
+numpy==2.2.6
+
+# 可视化
+matplotlib==3.10.8
+seaborn==0.13.2
+plotly==6.7.0
+streamlit==1.57.0
+
+# 统计分析 / 机器学习
+scipy==1.15.3
+scikit-learn==1.7.2
+
+# 复杂网络
+networkx==3.4.2
